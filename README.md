@@ -1,2 +1,2 @@
 # NJ-Rasdorf
-Perpetually Memorializing Norma Jean Rasdorf — 1957–2026
+In Loving Memory of Norma Jean Rasdorf — 1957–2026
