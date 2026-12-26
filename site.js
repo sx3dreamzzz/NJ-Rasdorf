@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(btn&&nav)btn.addEventListener('click',()=>nav.classList.toggle('open'));
  const modal=document.querySelector('.modal-backdrop');
  if(modal&&!sessionStorage.getItem('norma-popup-dismissed')){
-   setTimeout(()=>modal.classList.add('show'),900);
+  
  }
  document.querySelectorAll('[data-close-modal]').forEach(el=>el.addEventListener('click',()=>{
    modal?.classList.remove('show');sessionStorage.setItem('norma-popup-dismissed','1');
