@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Remembering Norma Jean Rasdorf (1957–2026). Share memories, find service information, and celebrate her life."><title>Memories | Norma Jean Rasdorf</title><link rel="stylesheet" href="style.css"></head><body><header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html">Norma Jean Rasdorf<small>1957 — 2026</small></a><button class="menu-btn" aria-label="Toggle navigation">Menu</button><nav class="nav"><a href="index.html" >Home</a><a href="about.html" >About</a><a href="obituary.html" >Obituary</a><a href="flowers.html" >Flowers</a><a href="give.html" >Give</a><a href="events.html" >Events</a><a href="memories.html" aria-current=page>Memories</a><a href="timeline.html" >Timeline</a><a href="guestbook.html" >Guestbook</a></nav></div></header><main><section class="container narrow"><div class="eyebrow">Stories worth keeping</div><h1>Memories</h1><p class="lead">A photograph, a story, a favorite saying, or a small moment can help keep Norma's memory close.</p><div class="content-card"><h2>Share a memory with the family</h2><p>We would love to hear your favorite stories, memories, and moments with Norma. You are welcome to include a photograph.</p>
+<form class="form" action="https://formsubmit.co/sx3dreamzzz@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_cc" value="kellikaake@gmail.com,grasdorf@gmail.com">
+<input type="hidden" name="_subject" value="New memory of Norma Jean Rasdorf">
+<input type="hidden" name="_next" value="https://njrasdorf.com/thank-you.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="visitor-name">Your name</label><input id="visitor-name" type="text" name="name" placeholder="Your name" autocomplete="name" required maxlength="150">
+<label for="visitor-email">Your email (optional)</label><input id="visitor-email" type="email" name="email" placeholder="Your email address" autocomplete="email" maxlength="254">
+<label for="visitor-message">Your memory</label><textarea id="visitor-message" name="message" placeholder="Share your memory of Norma..." required maxlength="10000"></textarea>
+<label for="visitor-photo">Photograph (optional)</label><input id="visitor-photo" type="file" name="attachment" accept="image/jpeg,image/png,image/webp,image/gif,.jpg,.jpeg,.png,.webp,.gif" aria-describedby="photo-note"><p id="photo-note" class="small">Choose a JPG, PNG, WEBP or GIF photo up to 10 MB.</p>
+<button type="submit">Send memory to the family</button>
+</form><p class="small">Your submission will be emailed to the Rasdorf family through <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a>. The service retains form text for up to 30 days. Nothing is posted publicly automatically.</p></div></section></main><footer class="footer"><div class="serif" style="font-size:20px;color:#6e604d">Forever loved. Forever remembered.</div><p>In loving memory of Norma Jean Rasdorf · February 7, 1957 – December 22, 2026</p><p><a href="guestbook.html">Leave a message</a> · <a href="events.html">Service information</a></p></footer><script src="site.js"></script><script>
+const photoInput = document.getElementById('visitor-photo');
+photoInput.addEventListener('change', () => {
+  const file = photoInput.files[0];
+  photoInput.setCustomValidity(file && file.size > 10000000 ? 'Please choose a photograph smaller than 10 MB.' : '');
+  if (photoInput.validationMessage) photoInput.reportValidity();
+});
+</script></body></html>
